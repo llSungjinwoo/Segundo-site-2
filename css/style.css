@@ -1,0 +1,106 @@
+/*=================================Seção de Tags=================*/
+body {
+    margin: 0;
+    text-align: center;
+    font-family: sans-serif;
+    
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 562.2% ; /* 16% 1 em = 1*/
+    color: #66bfbf;
+    margin: 0 auto;
+    font-weight: normal;
+    line-height: 2;
+}
+
+h2, h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1,5rem;
+    color: #11999E;
+    
+}
+
+p {
+    line-height: 2;
+}
+
+hr {
+    border: dotted red 6px;
+    border-bottom: none;
+    width: 5%;
+    
+    
+}
+
+
+
+
+/*=================================Seção de Classes=================*/
+
+.top-container{
+    background-color: #3674b5; 
+    position: relative;
+    padding-top: 100px;
+}
+
+.efeito {
+    text-decoration: underline;
+    color: #66bfbf;
+}
+
+.celebro-tech-cima {
+    position: absolute;
+    right: 20%;
+    top: 50px;
+}
+
+
+
+.celebro-tech-baixo {
+    position: absolute;
+    right: 70%;
+    bottom: 1%
+
+}
+
+.skill-row {
+   width: 50%; 
+   margin:100px auto 10px auto;
+   text-align: left;
+   line-height: 2;
+}
+
+.code-img {
+    width: 25%;
+    float: left;
+    margin-right: 30px;
+}
+
+.chilli-img {
+    width: 25%;
+    float: right; 
+    margin-right: 30px;
+}
+
+.middle-container {
+    margin: 100px auto;
+}
+
+.bottom-container {
+    background-color:#66bfbf
+    
+}
+
+.github-emoji {
+  text-decoration: none;
+  font-size: 1.5em;
+  transition: transform 0.2s ease;
+  color: black; /* cor padrão */
+}
+
+.github-emoji:hover {
+  transform: scale(1.2);
+  color: red; /* muda a cor do emoji no hover */
+}
